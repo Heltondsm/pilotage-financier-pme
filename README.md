@@ -8,7 +8,7 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 ![Gemini](https://img.shields.io/badge/IA-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Tests IA](https://img.shields.io/badge/assistant_IA-48%2F48_réponses_justes-22c55e?style=flat-square)
-![Tests](https://img.shields.io/badge/72_contrôles_dbt-passing-22c55e?style=flat-square)
+![Tests](https://img.shields.io/badge/43_contrôles_dbt-passing-22c55e?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Completed-22c55e?style=flat-square)
 
 Un grossiste en matériaux d'Île-de-France voulait savoir chaque matin où en sont ses ventes, qui lui doit de l'argent, combien il aura en banque dans 90 jours et s'il fait mieux que ses concurrents. **Une chaîne Airflow, dbt et BigQuery recalcule tout chaque nuit, la prévision de trésorerie tombe à 4,8 % du solde réel à 30 jours, et un assistant IA répond à ses questions en français : 48 réponses justes sur 48 aux tests.**
@@ -113,7 +113,7 @@ Une page de diagnostic applique la même méthode à n'importe quelle entreprise
 | Bilans en double ou datés dans le futur (écartés) | 32 026 |
 | Bilans avec compte de résultat confidentiel (chiffres vidés) | 1 616 139 |
 
-Les **72 contrôles dbt** passent sur BigQuery et sur DuckDB, avec des résultats identiques.
+Les **43 contrôles dbt** passent à chaque exécution de la chaîne.
 
 ### 5️⃣ Le tableau de bord du directeur financier
 

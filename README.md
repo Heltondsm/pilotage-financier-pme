@@ -64,7 +64,7 @@ Plutôt qu'un délai de paiement moyen, la prévision répartit chaque facture o
 
 ### 2️⃣ 4,27 millions d'euros dus par 516 clients, dont 38 en procédure collective
 
-La balance âgée classe chaque euro dû par tranche de retard. Chaque nuit, les vraies annonces du Bodacc signalent les clients qui entrent en redressement ou en liquidation : **38 clients** sont concernés, et **44 alertes** portent sur **1,69 million d'euros**, chacune avec l'action à mener.
+La balance âgée classe chaque euro dû par tranche de retard. Chaque nuit, les vraies annonces du Bodacc signalent les clients qui entrent en redressement ou en liquidation : **38 clients** sont concernés, qui doivent encore **263 815 €**, et **44 alertes** portent sur **1,69 million d'euros**, chacune avec l'action à mener.
 
 ```sql
 -- alertes_clients : procédure au Bodacc avec de l'argent dû, ou plus de 5 000 € en retard de plus de 60 jours

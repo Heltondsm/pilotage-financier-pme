@@ -274,6 +274,7 @@ Data Analyst | 10 ans d'expérience business (retail et e-commerce)
 
 ## 🔗 Autres projets
 
+- [Data Quality et risque de crédit : fiabiliser un référentiel clients sous Dataiku](https://github.com/Heltondsm/dataiku-data-quality-referentiel-tiers), 12 règles de qualité, SIRENE et BODACC, 4 tableaux de bord, 99 % de l'encours surveillable une fois les SIREN validés, contre 93,8 %
 - [Détection de faux billets : 4 modèles comparés, une application livrée](https://github.com/Heltondsm/python-detection-faux-billets), qualité des données (37 valeurs manquantes estimées, valeurs extrêmes gardées), régression logistique à 98 faux sur 100 et aucun vrai billet bloqué
 - [CRM data et agents IA : centraliser opportunités, contacts et échanges](https://github.com/Heltondsm/crm-data-agents-ia), PostgreSQL alimenté par des API, collecte Python planifiée, opportunités notées par IA, testé automatiquement à chaque push
 - [Tableau de bord Power BI : portefeuille de projets](https://github.com/Heltondsm/powerbi-portefeuille-projets-rls), 104 projets dans 52 pays, sécurité au niveau des lignes sur 3 rôles, 25 mesures DAX
